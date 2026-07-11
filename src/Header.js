@@ -1,11 +1,11 @@
 
 import { useState } from 'react';
-import { FaTrashAlt, FaPlusCircle ,Fasearch } from 'react-icons/fa';
+import { FaTrashAlt, FaPlusCircle } from 'react-icons/fa';
 import confetti from 'canvas-confetti';
 
 const Header = (props) => {
-   const [name, setname] = useState('Dhuryodhana');
-   const [count, setCount] = useState(0);
+   
+
    const [items, setitems] = useState([
      { id: 'id1', checked: false, item: 'item1' },
      { id: 'id2', checked: false, item: 'item2' }
