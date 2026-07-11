@@ -11,3 +11,177 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Styles the main application card wrapper */
+.card {
+  background: #c4e1e9;
+
+  width: 100%;
+  max-width: 400px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(130, 119, 226, 0.05);
+}
+
+header h1 {
+  font-size: 1.75rem;
+  color: #eee7e7;
+  margin-top: 0;
+  margin-bottom: 24px;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 700;
+  background: linear-gradient(45deg, #3b72ca, #5a7fac);
+}
+
+
+.success-box {
+  background-color: #e6f4ea;
+  color: #137333;
+  border: 1px solid #ceead6;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+  animation: slideDownFadeIn 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+
+@keyframes slideDownFadeIn {
+  from { 
+    opacity: 0; 
+    transform: translateY(-12px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+
+.searchForm, .addForm {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 10px;
+}
+
+.searchForm label, .addForm label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.searchForm input, .addForm input {
+  padding: 12px 16px;
+  font-size: 0.95rem;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  outline: none;
+  transition: all 0.2s ease;
+  background-color: #f8fafc;
+}
+
+.searchForm input:focus, .addForm input:focus {
+  border-color: #0d4db4;
+  background-color: #e9edf3;
+  box-shadow: 0 1px 0 3px rgba(90, 139, 219, 0.15);
+}
+
+/* Add Item Submit Button */
+.addForm button {
+background: linear-gradient(45deg, #3b82f6, #e0e0cb);
+border-color: #f9f9fa;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.25rem;
+  margin-top: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.addForm button:hover {
+  background-color: #e6eaf3;
+}
+
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 24px 0 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Stacks elements inside item card vertically and centers them */
+.item {
+  display: flex;
+  flex-direction: row; 
+  align-items: center;    
+  justify-content: center;
+  gap: 10px;              
+  padding: 16px;
+  background-color: #f8fafc;
+  border: 1px solid #f1f5f9;
+  border-radius: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.item:hover {
+  background-color: #c1e6e0;
+  transform: translateY(-2px);
+  color:#ceead6;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+/* Sizing for checkbox */
+.item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #3b82f6;
+  cursor: pointer;
+}
+
+/* Text formatting for item names */
+.item label {
+  font-size: 1rem;
+  color: #334155;
+  font-weight: 500;
+  text-align: center;
+  word-break: break-all;
+}
+
+
+.item svg {
+  font-size: 1.2rem;
+  color: #94a3b8; 
+  cursor: pointer;
+  transition: color 0.2s cubic-bezier(0.4, 0, 0.2, 1), 
+              transform 0.2s ease;
+}
+
+
+.item svg:hover {
+  color: #ef4444;
+  transform: scale(1.18);
+}
