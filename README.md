@@ -5,7 +5,11 @@ It divides items into active states and discarded history while offering an ultr
 
 
 🧠 Core FunctionalityDynamic Addition: 
+
 Appends new ingredients or household goods to your list immediately.
+
 Smart Discarding: Clears out items with a single click, keeping your dashboard clean.
+
 Instant Verification: A search bar filters through your current list in real-time, telling you instantly if an item is already added or missing.
+
 Conditional Rendering: Displays status updates based on search results (e.g., "Item found" or "Not in list").
